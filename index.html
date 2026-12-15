@@ -3,54 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Alarm Raid サポート</title>
-<meta name="description" content="Alarm Raid — 止めても、ミッションを解くまで鳴り続ける目覚まし。">
+<title>Alarm Raid</title>
+<meta name="description" content="Alarm Raid — 止めても、ミッションを解くまで鳴り続ける目覚まし。 The alarm that keeps ringing until you complete the mission.">
 <link rel="icon" href="icon.svg">
-<link rel="apple-touch-icon" href="icon.svg">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<div class="wrap">
-<div class="hero">
-<img src="icon.svg" alt="Alarm Raid アイコン">
-<h1>Alarm Raid</h1>
-<p>止めても、ミッションを解くまで鳴り続ける目覚まし。</p>
-</div>
-<div class="lang"><a class="on" href="index.html">日本語</a><a href="en.html">English</a></div>
-<h2>Alarm Raidとは</h2>
-<div class="card">
-<p>動き回るテンキーで暗証番号を入力し、スマホを激しく振り続けると解除できる目覚ましアプリです。ロック画面で「停止」を押しても、ミッションを完了するまで2分ごとに追撃アラームが鳴ります。</p>
-<ul>
-<li>難易度は5段階（イージー〜地獄）。振る時間は10〜60秒</li>
-<li>アラーム音6種・ミッション中の曲4種から選べる</li>
-<li>毎日・平日・祝日を除く平日・曜日指定・日付指定</li>
-<li>仮眠タイマー</li>
-<li>アカウント登録・広告・サブスクなし</li>
-</ul>
-</div>
-<h2>よくある質問</h2>
-<div class="card">
-<h3>アラームが鳴りません</h3>
-<p>iPhoneの「設定」→「アプリ」→「Alarm Raid」で「アラーム」をオンにしてください。オフのままだとアラームを予約できません。</p>
-<h3>「停止」を押したのにまた鳴ります</h3>
-<p>仕様です。アプリを開いてミッションを完了すると、その回の追撃アラームはすべて止まります。</p>
-<h3>祝日を除く設定はどうやって祝日を判定していますか</h3>
-<p>日本の祝日を端末内で計算しています。カレンダーへのアクセスを許可した場合は、カレンダーの祝日も参考にします。読み取りは端末内だけで行い、外部には送信しません。</p>
-<h3>アラームを一時的に止めたい</h3>
-<p>ホームのアラーム一覧にあるスイッチをオフにしてください。オンに戻すと次の時刻から再び予約されます。</p>
-<h3>どんな音が鳴りますか</h3>
-<p>標準のアラーム音は、深い眠りからでも起きやすいとされる低めの音（520Hz）を使っています。アプリを開くと、ミッションをクリアするまで曲が流れ続けます。どちらもアラームごとに変更でき、アラーム一覧から選び直すこともできます。</p>
-<h3>機種変更したらアラームは引き継がれますか</h3>
-<p>アラームは端末内にのみ保存されるため、新しい端末で設定し直してください。</p>
-</div>
-<h2>お問い合わせ</h2>
-<div class="card">
-<p>不具合やご要望は、下記のメールアドレスまでお送りください。お使いのiPhoneの機種とiOSのバージョンを書いていただけると助かります。</p>
-<p><a href="mailto:alarmraid.support@gmail.com">alarmraid.support@gmail.com</a></p>
-</div>
-<footer>
-<a href="privacy.html">プライバシーポリシー</a> ・ © 2026 Alarm Raid
-</footer>
-</div>
+<div class="wrap" id="app"><noscript><h1>Alarm Raid</h1><p>Support: <a href="mailto:alarmraid.support@gmail.com">alarmraid.support@gmail.com</a> · <a href="privacy.html">Privacy Policy</a></p></noscript></div>
+<script src="i18n.js"></script>
+<script>render("support");</script>
 </body>
 </html>

@@ -8,7 +8,7 @@ a{color:var(--red)}
 .hero img{width:112px;height:112px;border-radius:26px;box-shadow:0 0 48px rgba(255,45,61,.35)}
 .hero h1{font-size:34px;margin:16px 0 4px;letter-spacing:.02em}
 .hero p{color:var(--sub);margin:0}
-.lang{display:flex;gap:8px;justify-content:center;margin:20px 0 8px}
+.lang{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:20px 0 8px}
 .lang a{color:var(--sub);text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:4px 14px;font-size:14px}
 .lang a.on{color:#fff;border-color:var(--red);background:rgba(255,45,61,.12)}
 h2{font-size:20px;margin:36px 0 10px;padding-left:10px;border-left:3px solid var(--red)}
