@@ -1,0 +1,21 @@
+:root{--bg:#0b0b0d;--card:#16161a;--line:#2a2a30;--text:#f2f2f4;--sub:#a0a0aa;--red:#ff2d3d;}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans","Noto Sans JP","Segoe UI",sans-serif;line-height:1.75}
+a{color:var(--red)}
+.wrap{max-width:720px;margin:0 auto;padding:32px 20px 64px}
+.hero{text-align:center;padding:24px 0 8px}
+.hero img{width:112px;height:112px;border-radius:26px;box-shadow:0 0 48px rgba(255,45,61,.35)}
+.hero h1{font-size:34px;margin:16px 0 4px;letter-spacing:.02em}
+.hero p{color:var(--sub);margin:0}
+.lang{display:flex;gap:8px;justify-content:center;margin:20px 0 8px}
+.lang a{color:var(--sub);text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:4px 14px;font-size:14px}
+.lang a.on{color:#fff;border-color:var(--red);background:rgba(255,45,61,.12)}
+h2{font-size:20px;margin:36px 0 10px;padding-left:10px;border-left:3px solid var(--red)}
+h3{font-size:16px;margin:20px 0 4px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 20px;margin:12px 0}
+.card p{margin:6px 0}
+ul{padding-left:1.3em}
+.muted{color:var(--sub);font-size:14px}
+footer{margin-top:48px;border-top:1px solid var(--line);padding-top:16px;color:var(--sub);font-size:13px;text-align:center}
+footer a{color:var(--sub)}

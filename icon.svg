@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+<defs>
+  <radialGradient id="bg" cx="50%" cy="55%" r="65%">
+    <stop offset="0" stop-color="#40090F"/>
+    <stop offset="0.55" stop-color="#150709"/>
+    <stop offset="1" stop-color="#050506"/>
+  </radialGradient>
+  <linearGradient id="key" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#34343D"/>
+    <stop offset="1" stop-color="#1A1A20"/>
+  </linearGradient>
+  <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+    <feGaussianBlur stdDeviation="20" result="b"/>
+    <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  <filter id="glowSmall" x="-60%" y="-60%" width="220%" height="220%">
+    <feGaussianBlur stdDeviation="14" result="b"/>
+    <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+</defs>
+<rect width="1024" height="1024" fill="url(#bg)"/>
+<g filter="url(#glow)">
+  <g transform="translate(322 262) rotate(-32)"><path d="M -105 30 A 105 105 0 0 1 105 30 Z" fill="#FF3B4E"/></g>
+  <g transform="translate(702 262) rotate(32)"><path d="M -105 30 A 105 105 0 0 1 105 30 Z" fill="#FF3B4E"/></g>
+  <rect x="488" y="232" width="48" height="70" rx="16" fill="#FF3B4E"/>
+  <line x1="330" y1="812" x2="282" y2="876" stroke="#FF3B4E" stroke-width="40" stroke-linecap="round"/>
+  <line x1="694" y1="812" x2="742" y2="876" stroke="#FF3B4E" stroke-width="40" stroke-linecap="round"/>
+  <circle cx="512" cy="570" r="286" fill="#0B0B0F" stroke="#FF3B4E" stroke-width="46"/>
+</g>
+<g transform="translate(381.0 441.2) rotate(11.9)"><rect x="-50.0" y="-50.0" width="100" height="100" rx="26" fill="url(#key)" stroke="#44444E" stroke-width="5"/></g><g transform="translate(511.3 440.2) rotate(2.4)"><rect x="-50.0" y="-50.0" width="100" height="100" rx="26" fill="url(#key)" stroke="#44444E" stroke-width="5"/></g><g transform="translate(635.7 440.2) rotate(3.6)"><rect x="-50.0" y="-50.0" width="100" height="100" rx="26" fill="url(#key)" stroke="#44444E" stroke-width="5"/></g><g transform="translate(387.9 561.9) rotate(-5.5)"><rect x="-50.0" y="-50.0" width="100" height="100" rx="26" fill="url(#key)" stroke="#44444E" stroke-width="5"/></g><g transform="translate(503.8 576.2) rotate(5.4)"><rect x="-50.0" y="-50.0" width="100" height="100" rx="26" fill="#FF3B4E" stroke="#FF9AA3" stroke-width="5" filter="url(#glowSmall)"/></g><g transform="translate(632.8 579.6) rotate(13.0)"><rect x="-50.0" y="-50.0" width="100" height="100" rx="26" fill="url(#key)" stroke="#44444E" stroke-width="5"/></g><g transform="translate(385.1 702.3) rotate(-9.6)"><rect x="-50.0" y="-50.0" width="100" height="100" rx="26" fill="url(#key)" stroke="#44444E" stroke-width="5"/></g><g transform="translate(502.3 700.6) rotate(-12.3)"><rect x="-50.0" y="-50.0" width="100" height="100" rx="26" fill="url(#key)" stroke="#44444E" stroke-width="5"/></g><g transform="translate(635.8 694.8) rotate(-13.2)"><rect x="-50.0" y="-50.0" width="100" height="100" rx="26" fill="url(#key)" stroke="#44444E" stroke-width="5"/></g>
+</svg>
